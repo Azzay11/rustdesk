@@ -63,8 +63,6 @@ env:
 # binary must not be built from one. CI runs keep them. There is no rust-cache here: its ~2 GB
 # entries rarely hit within the repository's 10 GB cache limit and evicted everything else.
 jobs:
-
-jobs:
   generate-bridge:
     uses: ./.github/workflows/bridge.yml
     with:
